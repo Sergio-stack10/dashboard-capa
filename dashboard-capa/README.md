@@ -239,6 +239,19 @@ requête n'est envoyée**.
   et **garde la source la plus complète** ; l'import du classeur DASHBOARD reconstruit aussi
   le suivi par conseiller et les créneaux (dates du fichier importé).
 
+## Nouveautés v18
+
+- **Prévision** : la prévision du jour vient de l'onglet « Prévision » du classeur Webhelp
+  (prévisions **hebdomadaires par flux**, semaines ISO lundi → dimanche, dernier snapshot),
+  répartie selon les poids journaliers — exacte aux frontières de mois (parts mensuelles des
+  semaines chevauchantes) ; repli : prévu du mois × poids journalier.
+- **Analyse par conseiller** : répond maintenant aux filtres (période, canaux PHONE/MAIL/CHAT) ;
+  le filtre « vue par jour » est repeuplé dynamiquement — les nouvelles dates importées apparaissent
+  et un jour choisi explicitement prime sur la période active.
+- **Les noms de fichiers ne sont plus mentionnés** dans l'outil (descriptions d'import, erreurs,
+  libellés, méta du socle).
+- **Semaines ISO lundi → dimanche** confirmées partout (Roadmap, vues semaine, filtre « Semaine »).
+
 ## Nouveautés v17
 
 - **Navigation** : onglet Planification supprimé ; « Analyse capa » devient **Analyse global** ;
